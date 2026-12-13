@@ -1,1 +1,22 @@
-
+[
+  {
+    "name": "R1",
+    "device_type": "cisco_ios",
+    "host": "R1 IP"
+  },
+  {
+    "name": "R2",
+    "device_type": "cisco_ios",
+    "host": "R2 IP"
+  },
+  {
+    "name": "SW1",
+    "device_type": "cisco_ios",
+    "host": "SW1 IP"
+  },
+  {
+    "name": "SW2",
+    "device_type": "cisco_ios",
+    "host": "SW2 IP"
+  },
+]
